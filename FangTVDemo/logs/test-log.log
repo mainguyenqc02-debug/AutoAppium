@@ -1,0 +1,26 @@
+[2025-10-20 16:54:48] [INFO] [Utils] - [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+[2025-10-20 16:55:12] [INFO] [AppiumTest1] - [TC_1] Bắt đầu kiểm tra UI của màn hình 1
+[2025-10-20 16:55:18] [INFO] [Screen1Page] - Onboarding image displayed: true
+[2025-10-20 16:55:18] [INFO] [Screen1Page] - Header text displayed: true
+[2025-10-20 16:55:18] [INFO] [Screen1Page] - Description text displayed: true
+[2025-10-20 16:55:18] [INFO] [AppiumTest1] - [TC_1] ✅ Giao diện màn hình 1 hiển thị đầy đủ.
+[2025-10-20 16:55:20] [INFO] [AppiumTest1] - [TC_2] Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2
+[2025-10-20 16:55:20] [INFO] [Screen1Page] - Clicking Continue button on Screen1
+[2025-10-20 16:55:22] [INFO] [Screen2Page] - Header text displayed: true
+[2025-10-20 16:55:22] [INFO] [AppiumTest1] - [TC_2] ✅ Chuyển sang màn hình 2 thành công.
+[2025-10-20 16:55:22] [INFO] [AppiumTest1] - [TC_3] Bắt đầu kiểm tra UI của màn hình 2
+[2025-10-20 16:55:22] [INFO] [Screen2Page] - Onboarding image displayed: true
+[2025-10-20 16:55:22] [INFO] [Screen2Page] - Header text displayed: true
+[2025-10-20 16:55:23] [INFO] [Screen2Page] - Description text displayed: true
+[2025-10-20 16:55:23] [INFO] [AppiumTest1] - [TC_3] ✅ Giao diện màn hình 2 hiển thị đầy đủ.
+[2025-10-20 16:55:23] [INFO] [AppiumTest1] - [TC_4] Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3
+[2025-10-20 16:55:23] [INFO] [Screen2Page] - Clicking Continue button on Screen2.
+[2025-10-20 16:55:24] [INFO] [Screen3Page] - Header text displayed: true
+[2025-10-20 16:55:24] [INFO] [AppiumTest1] - [TC_4] ✅ Chuyển sang màn hình 3 thành công.
+[2025-10-20 16:55:24] [INFO] [AppiumTest1] - [TC_5] Bắt đầu kiểm tra UI của màn hình 3
+[2025-10-20 16:55:24] [INFO] [Screen3Page] - Onboarding image displayed: true
+[2025-10-20 16:55:25] [INFO] [Screen3Page] - Header text displayed: true
+[2025-10-20 16:55:25] [INFO] [Screen3Page] - Description text displayed: true
+[2025-10-20 16:55:25] [INFO] [AppiumTest1] - [TC_5] ✅ Giao diện màn hình 3 hiển thị đầy đủ.

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="AppiumTestSuite" >
+
+
+    <test name="AppiumTest">
+        <classes>
+<!--            <class name="function.onboarding.testcase.AppiumTest1"/>-->
+            <class name="function.onboarding.testcase.AppiumTest1"/>
+        </classes>
+    </test>
+
+</suite>
