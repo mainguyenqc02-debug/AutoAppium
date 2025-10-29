@@ -92,7 +92,7 @@
                         <suiteXmlFile>testng.xml</suiteXmlFile>
                     </suiteXmlFiles>
                     <!-- Tạo báo cáo cho TestNG -->
-                    <reportFormat>emailable</reportFormat>
+<!--                    <reportFormat>emailable</reportFormat>-->
                     <systemPropertyVariables>
                         <allure.results.directory>target/allure-results</allure.results.directory>
                     </systemPropertyVariables>

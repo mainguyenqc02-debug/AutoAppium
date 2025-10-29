@@ -43,3 +43,555 @@
 2025-10-21 13:40:27 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 375f4f0a-e924-4d1b-9f29-294af9b44381
 2025-10-21 13:40:27 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: cc8bd93f-55ef-4791-9de9-dc9e11fe6113
 2025-10-21 13:40:28 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: cc8bd93f-55ef-4791-9de9-dc9e11fe6113
+2025-10-21 14:46:29 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 14:47:19 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1
+2025-10-21 14:47:29 [main] INFO : Test Case [[TC_1]] PASSED ✅ - màn hình 1 UI hiển thị đầy đủ - UUID: aab2b000-41c0-4763-a496-f1e4586ac0ec
+2025-10-21 14:47:29 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển sang màn hình 2
+2025-10-21 14:47:31 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 5e1a76ee-bbb0-4dc7-82c0-e70c09293481
+2025-10-21 14:47:31 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2
+2025-10-21 14:47:32 [main] INFO : Test Case [[TC_3]] PASSED ✅ - màn hình 2 UI hiển thị đầy đủ - UUID: 340471c0-9231-4e4e-ad86-dfba446962f1
+2025-10-21 14:47:32 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển sang màn hình 3
+2025-10-21 14:47:33 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 7ef6dc73-fada-4e27-9d90-56ecde3f6405
+2025-10-21 14:47:33 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3
+2025-10-21 14:47:34 [main] INFO : Test Case [[TC_5]] PASSED ✅ - màn hình 3 UI hiển thị đầy đủ - UUID: a5e22265-2cb3-4569-bc90-11c391e21e8d
+2025-10-21 15:25:05 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 15:25:38 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1
+2025-10-21 15:25:46 [main] INFO : Test Case [[TC_1]] PASSED ✅ - màn hình 1 UI hiển thị đầy đủ - UUID: 16d7b6f2-bcb2-4bc3-bfc3-bdf868ce5389
+2025-10-21 15:25:47 [main] ERROR: Test Case [[TC_1]] FAILED ❌ - Error: Error: Lỗi khi kiểm tra UI của màn hình 1 Error: Error creating CSV file: report-csv\test_results.csv (The system cannot find the path specified) - UUID: b9880a30-5872-411d-bbcd-8a209e9d6ca0
+2025-10-21 15:25:47 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển sang màn hình 2
+2025-10-21 15:25:49 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 796e54cf-3aaf-40de-94d7-2544414eea66
+2025-10-21 15:25:50 [main] ERROR: Test Case [[TC_2]] FAILED ❌ - Error: Error: Lỗi khi chuyển sang màn hình 2 Error: Error creating CSV file: report-csv\test_results.csv (The system cannot find the path specified) - UUID: 0cbfa743-2b69-4704-9d68-501824bc4b96
+2025-10-21 15:25:50 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển sang màn hình 3
+2025-10-21 15:25:51 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 2316e019-81e2-44d9-9aeb-72df1422f256
+2025-10-21 15:25:52 [main] ERROR: Test Case [[TC_4]] FAILED ❌ - Error: Error: Lỗi khi chuyển sang màn hình 3 Error: Error creating CSV file: report-csv\test_results.csv (The system cannot find the path specified) - UUID: c6560362-5819-4794-8d40-f62a607ab4a7
+2025-10-21 15:26:38 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 15:27:00 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1
+2025-10-21 15:27:08 [main] INFO : Test Case [[TC_1]] PASSED ✅ - màn hình 1 UI hiển thị đầy đủ - UUID: 5dc61c4b-01fc-4288-a35c-258389c8d713
+2025-10-21 15:27:08 [main] ERROR: Test Case [[TC_1]] FAILED ❌ - Error: Error: Lỗi khi kiểm tra UI của màn hình 1 Error: Error creating CSV file: report-csv\test_results.csv (The system cannot find the path specified) - UUID: c3473e81-dd9a-423c-9418-71a5db8b6f83
+2025-10-21 15:27:08 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển sang màn hình 2
+2025-10-21 15:27:10 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 140f81bf-a255-4ba1-ab38-c9ea9fb6c884
+2025-10-21 15:27:10 [main] ERROR: Test Case [[TC_2]] FAILED ❌ - Error: Error: Lỗi khi chuyển sang màn hình 2 Error: Error creating CSV file: report-csv\test_results.csv (The system cannot find the path specified) - UUID: 1c7e15d4-d5ea-4900-8710-150f7d9620f6
+2025-10-21 15:27:11 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển sang màn hình 3
+2025-10-21 15:27:12 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: ac6236ee-8e60-440a-8b66-f5209cdfaf54
+2025-10-21 15:27:12 [main] ERROR: Test Case [[TC_4]] FAILED ❌ - Error: Error: Lỗi khi chuyển sang màn hình 3 Error: Error creating CSV file: report-csv\test_results.csv (The system cannot find the path specified) - UUID: d3bc78e1-48ca-4f5b-859e-9b98d377a848
+2025-10-21 15:31:49 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 15:32:11 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1
+2025-10-21 15:32:18 [main] INFO : Test Case [[TC_1]] PASSED ✅ - màn hình 1 UI hiển thị đầy đủ - UUID: 3fbdca5c-1055-4ae2-a2db-bfedd7f8f8ec
+2025-10-21 15:32:18 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển sang màn hình 2
+2025-10-21 15:32:20 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: a4dd2692-8b45-42f1-9e89-daec0d21ace6
+2025-10-21 15:32:20 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2
+2025-10-21 15:32:21 [main] INFO : Test Case [[TC_3]] PASSED ✅ - màn hình 2 UI hiển thị đầy đủ - UUID: 5295a147-9ec7-4b09-8914-556406f88fd0
+2025-10-21 15:32:21 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển sang màn hình 3
+2025-10-21 15:32:23 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: ad6e7c7c-fb26-41bd-9cbf-6eaff63b201b
+2025-10-21 15:32:23 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3
+2025-10-21 15:32:23 [main] INFO : Test Case [[TC_5]] PASSED ✅ - màn hình 3 UI hiển thị đầy đủ - UUID: d57872f2-55a5-4485-9f2f-07a6fda3cd51
+2025-10-21 15:40:44 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 15:41:09 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1
+2025-10-21 15:41:21 [main] INFO : Test Case [[TC_1]] PASSED ✅ - màn hình 1 UI hiển thị đầy đủ - UUID: 0c59517a-8355-4f3e-8138-809c5a615cd0
+2025-10-21 15:41:21 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển sang màn hình 2
+2025-10-21 15:41:24 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 7eff4b38-3339-4054-b9ff-fca5466a4a03
+2025-10-21 15:41:24 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2
+2025-10-21 15:41:25 [main] INFO : Test Case [[TC_3]] PASSED ✅ - màn hình 2 UI hiển thị đầy đủ - UUID: c960e20e-6b90-4f0e-9f95-1bf44b414317
+2025-10-21 15:41:25 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển sang màn hình 3
+2025-10-21 15:41:27 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 27c7172d-ed81-4f29-9ed4-20dd8d5279f6
+2025-10-21 15:41:27 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3
+2025-10-21 15:41:27 [main] INFO : Test Case [[TC_5]] PASSED ✅ - màn hình 3 UI hiển thị đầy đủ - UUID: 582a9858-d236-4878-b156-100b8f283d3e
+2025-10-21 16:11:26 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 16:12:23 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 16:12:59 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 60e18eca-22c4-4842-adb1-4c611c647807
+2025-10-21 16:13:08 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 60e18eca-22c4-4842-adb1-4c611c647807
+2025-10-21 16:13:08 [main] ERROR: Test Case [[TC_1]] FAILED ❌ - Error: Lỗi khi kiểm tra UI màn hình 1 - UUID: 60e18eca-22c4-4842-adb1-4c611c647807 Error: Error creating CSV file: reportLogCSV\test_results.csv (The system cannot find the path specified)
+2025-10-21 16:13:08 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 35738f85-1c34-4f2f-8570-69c6c90288a1
+2025-10-21 16:13:10 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 35738f85-1c34-4f2f-8570-69c6c90288a1
+2025-10-21 16:13:10 [main] ERROR: Test Case [[TC_2]] FAILED ❌ - Error: Lỗi khi chuyển sang màn hình 2 - UUID: 35738f85-1c34-4f2f-8570-69c6c90288a1 Error: Error creating CSV file: reportLogCSV\test_results.csv (The system cannot find the path specified)
+2025-10-21 16:13:10 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 270e8a14-ed7f-42f3-9b93-33e1ba54df0e
+2025-10-21 16:13:12 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 270e8a14-ed7f-42f3-9b93-33e1ba54df0e
+2025-10-21 16:13:12 [main] ERROR: Test Case [[TC_4]] FAILED ❌ - Error: Lỗi khi chuyển sang màn hình 3 - UUID: 270e8a14-ed7f-42f3-9b93-33e1ba54df0e Error: Error creating CSV file: reportLogCSV\test_results.csv (The system cannot find the path specified)
+2025-10-21 16:17:54 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 16:18:19 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: cb8dad2d-1637-47ac-9fad-6c84b27ff001
+2025-10-21 16:18:26 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: cb8dad2d-1637-47ac-9fad-6c84b27ff001
+2025-10-21 16:18:26 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: ed94b12c-9f77-4868-86cf-6221743ec08e
+2025-10-21 16:18:27 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: ed94b12c-9f77-4868-86cf-6221743ec08e
+2025-10-21 16:18:27 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 2d854fdf-c72b-4305-913d-941797c2df26
+2025-10-21 16:18:28 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 2d854fdf-c72b-4305-913d-941797c2df26
+2025-10-21 16:18:28 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 584ff4ab-5a74-487a-bd75-8937f3fabf44
+2025-10-21 16:18:29 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 584ff4ab-5a74-487a-bd75-8937f3fabf44
+2025-10-21 16:18:29 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 1e7e0c52-0600-4d63-af06-a6525a23c142
+2025-10-21 16:18:30 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 1e7e0c52-0600-4d63-af06-a6525a23c142
+2025-10-21 16:45:58 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 16:46:33 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 04a2fd35-2d94-48bd-a8d2-9cab6b2631bc
+2025-10-21 16:46:43 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 04a2fd35-2d94-48bd-a8d2-9cab6b2631bc
+2025-10-21 16:46:43 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 698cf350-854c-49ca-bb09-54edadcc7765
+2025-10-21 16:46:45 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 698cf350-854c-49ca-bb09-54edadcc7765
+2025-10-21 16:46:45 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: d2216333-677c-47d5-a748-ff49f65b6b4f
+2025-10-21 16:46:46 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: d2216333-677c-47d5-a748-ff49f65b6b4f
+2025-10-21 16:46:46 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 633c4683-3cdc-486a-99f5-3775f3ff1714
+2025-10-21 16:46:48 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 633c4683-3cdc-486a-99f5-3775f3ff1714
+2025-10-21 16:46:48 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 5f733dc2-212c-43f0-9ad1-96af782de15c
+2025-10-21 16:46:48 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 5f733dc2-212c-43f0-9ad1-96af782de15c
+2025-10-21 16:50:27 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-21 16:50:27 [main] INFO : [TestNG] Running:
+  D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml
+
+2025-10-21 16:50:41 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-21 16:50:42 [main] INFO : [TestNG] Running:
+  D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml
+
+2025-10-21 16:51:38 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1
+2025-10-21 16:51:46 [main] INFO : Test Case [[TC_1]] PASSED ✅ - màn hình 1 UI hiển thị đầy đủ - UUID: a0136c9b-2fb1-441c-8ff3-84c8531aef87
+2025-10-21 16:51:46 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển sang màn hình 2
+2025-10-21 16:51:47 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 4bccfe08-4203-455f-aeeb-a0cdecb1a283
+2025-10-21 16:51:47 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2
+2025-10-21 16:51:48 [main] INFO : Test Case [[TC_3]] PASSED ✅ - màn hình 2 UI hiển thị đầy đủ - UUID: a6b73d1a-1801-4df8-be43-dd145a1b3371
+2025-10-21 16:51:48 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển sang màn hình 3
+2025-10-21 16:51:50 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: dafee526-6df7-46ec-8e7d-d1fee8b4134f
+2025-10-21 16:51:50 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3
+2025-10-21 16:51:51 [main] INFO : Test Case [[TC_5]] PASSED ✅ - màn hình 3 UI hiển thị đầy đủ - UUID: 54b79062-f41e-49b2-b2bb-328d4f36fbec
+2025-10-21 16:53:28 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 16:53:49 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 2ae57b5e-3129-4c5b-8895-3fd33b1e7285
+2025-10-21 16:53:57 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 2ae57b5e-3129-4c5b-8895-3fd33b1e7285
+2025-10-21 16:53:57 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 42b41422-08ec-4152-8907-cae0329606a3
+2025-10-21 16:53:59 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 42b41422-08ec-4152-8907-cae0329606a3
+2025-10-21 16:53:59 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 9669efda-2a20-49b4-9326-fd873e70b2e9
+2025-10-21 16:53:59 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 9669efda-2a20-49b4-9326-fd873e70b2e9
+2025-10-21 16:54:00 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: ad60e4d5-41a3-430a-8e2d-0e78a47567a3
+2025-10-21 16:54:01 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: ad60e4d5-41a3-430a-8e2d-0e78a47567a3
+2025-10-21 16:54:01 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 2b0047f4-220f-4b81-b8c4-5ba822ece37c
+2025-10-21 16:54:02 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 2b0047f4-220f-4b81-b8c4-5ba822ece37c
+2025-10-21 17:00:38 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-21 17:00:39 [main] INFO : [TestNG] Running:
+  D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml
+
+2025-10-21 17:01:03 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 22d10636-7fe0-4a4f-ab8e-27ef97047e64
+2025-10-21 17:01:11 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 22d10636-7fe0-4a4f-ab8e-27ef97047e64
+2025-10-21 17:01:11 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 7bed1f62-fec2-4073-a8bd-b5de3c804cc6
+2025-10-21 17:01:13 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 7bed1f62-fec2-4073-a8bd-b5de3c804cc6
+2025-10-21 17:01:13 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 5ad508a4-e4cd-4032-850b-fb4a31ec9312
+2025-10-21 17:01:14 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 5ad508a4-e4cd-4032-850b-fb4a31ec9312
+2025-10-21 17:01:14 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 7857902f-b247-4a8e-8ca7-11d02ffb7f1a
+2025-10-21 17:01:15 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 7857902f-b247-4a8e-8ca7-11d02ffb7f1a
+2025-10-21 17:01:16 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 0b5221ab-3576-403b-b74e-46a3fadf1cbf
+2025-10-21 17:01:16 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 0b5221ab-3576-403b-b74e-46a3fadf1cbf
+2025-10-21 17:01:39 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1
+2025-10-21 17:01:45 [main] INFO : Test Case [[TC_1]] PASSED ✅ - màn hình 1 UI hiển thị đầy đủ - UUID: bf41c2d7-ac9a-4a43-8451-49a9f1f77b94
+2025-10-21 17:01:46 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển sang màn hình 2
+2025-10-21 17:01:48 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 6fafbea5-2294-47fb-bb6b-6165485c53f2
+2025-10-21 17:01:48 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2
+2025-10-21 17:01:49 [main] INFO : Test Case [[TC_3]] PASSED ✅ - màn hình 2 UI hiển thị đầy đủ - UUID: 677567ec-8991-49d4-8ab6-1d9397324755
+2025-10-21 17:01:49 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển sang màn hình 3
+2025-10-21 17:01:50 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: a070bfc2-3a84-4253-9d44-7289bd3a4e7f
+2025-10-21 17:01:50 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3
+2025-10-21 17:01:51 [main] INFO : Test Case [[TC_5]] PASSED ✅ - màn hình 3 UI hiển thị đầy đủ - UUID: c9ea19d1-152f-4b10-a3f5-18c59a72bf74
+2025-10-21 17:10:08 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 17:10:30 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1
+2025-10-21 17:10:41 [main] INFO : Test Case [[TC_1]] PASSED ✅ - màn hình 1 UI hiển thị đầy đủ - UUID: 4766a3ef-2675-4c01-b2c0-3f0ce3332a35
+2025-10-21 17:10:41 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển sang màn hình 2
+2025-10-21 17:10:43 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 1f12cd64-806d-4e4d-a525-b924fb05edb5
+2025-10-21 17:10:43 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2
+2025-10-21 17:10:44 [main] INFO : Test Case [[TC_3]] PASSED ✅ - màn hình 2 UI hiển thị đầy đủ - UUID: 4d62051a-6809-4055-9dd5-b03425a03ba2
+2025-10-21 17:10:44 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển sang màn hình 3
+2025-10-21 17:10:46 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: fe9f0e30-5c4e-420f-800b-4b61d3b1963b
+2025-10-21 17:10:46 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3
+2025-10-21 17:10:46 [main] INFO : Test Case [[TC_5]] PASSED ✅ - màn hình 3 UI hiển thị đầy đủ - UUID: 87404949-1d4f-47fa-addf-65611db5d72c
+2025-10-21 17:11:53 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-21 17:12:15 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: d256b06a-6090-4270-8d17-39abaae067c1
+2025-10-21 17:12:23 [main] ERROR: Test Case [[TC_1]] FAILED ❌ - Error: Lỗi khi kiểm tra UI màn hình 1 - UUID: d256b06a-6090-4270-8d17-39abaae067c1 Error: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a3c7cc14-15eb-49d7-bf68-cd0c53543d74, findElement {using=xpath, value=//android.widget.TextView[@text='Giải trí chất ngất,
+mọi lúc mọi nơi jjggggg']}]
+Capabilities {appium:app: D:\MaiNguyen\CONGTY\FPT\HOC..., appium:appActivity: com.fpl.streaming.presentat..., appium:appPackage: vn.fpt.fangtv.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: D:\MaiNguyen\CONGTY\FPT\HOC..., automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID, platformVersion: 16, uiautomator2ServerInstallTimeout: 60000}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 320, appium:deviceScreenSize: 720x1280, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2, appium:platformVersion: 16, appium:statBarHeight: 48, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000, appium:viewportRect: {height: 1232, left: 0, top: 48, width: 720}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a3c7cc14-15eb-49d7-bf68-cd0c53543d74
+2025-10-21 17:12:23 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 423a9a6c-5b9e-4dc9-8081-129a0f981d2c
+2025-10-21 17:12:26 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 423a9a6c-5b9e-4dc9-8081-129a0f981d2c
+2025-10-21 17:12:26 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 87207bdc-4397-488e-9487-470455546c19
+2025-10-21 17:12:28 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 87207bdc-4397-488e-9487-470455546c19
+2025-10-21 17:12:28 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 7c053e13-7836-4f8d-ae50-646c22846d36
+2025-10-21 17:12:30 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 7c053e13-7836-4f8d-ae50-646c22846d36
+2025-10-21 17:12:30 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: fca66003-54ce-4e04-92f0-033cf885ea55
+2025-10-21 17:12:31 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: fca66003-54ce-4e04-92f0-033cf885ea55
+2025-10-21 17:33:46 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-21 17:34:22 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 3a326e75-f7b7-4ef3-96f3-d84e44a56315
+2025-10-21 17:34:32 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 3a326e75-f7b7-4ef3-96f3-d84e44a56315
+2025-10-21 17:34:32 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 858231c2-3d52-405f-a76b-d2cfce9a99a8
+2025-10-21 17:34:34 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 858231c2-3d52-405f-a76b-d2cfce9a99a8
+2025-10-21 17:34:34 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 8b9b8f43-2ff3-4edc-97b6-5a84dd5af25f
+2025-10-21 17:34:35 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 8b9b8f43-2ff3-4edc-97b6-5a84dd5af25f
+2025-10-21 17:34:35 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: d84b1651-ab0d-4f9b-a9ef-630f9e485a39
+2025-10-21 17:34:37 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: d84b1651-ab0d-4f9b-a9ef-630f9e485a39
+2025-10-21 17:34:37 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 0966dc3d-e157-435f-9647-325dcfdead82
+2025-10-21 17:34:38 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 0966dc3d-e157-435f-9647-325dcfdead82
+2025-10-21 17:35:05 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-21 17:35:32 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: fe8f5443-578c-4d91-a1ed-1a12244fbbc4
+2025-10-21 17:35:39 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: fe8f5443-578c-4d91-a1ed-1a12244fbbc4
+2025-10-21 17:35:39 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 82d9fab8-1b2f-42ca-b7f6-c8d53e15fd08
+2025-10-21 17:35:41 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 82d9fab8-1b2f-42ca-b7f6-c8d53e15fd08
+2025-10-21 17:35:41 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 06a9d1eb-8fb3-47be-81e4-a0f568f53810
+2025-10-21 17:35:43 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 06a9d1eb-8fb3-47be-81e4-a0f568f53810
+2025-10-21 17:35:43 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 45a2f8e6-ce8b-41fe-8ea7-27220b6f9f29
+2025-10-21 17:35:44 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 45a2f8e6-ce8b-41fe-8ea7-27220b6f9f29
+2025-10-21 17:35:44 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 3e32f5ca-e743-46ce-9572-98ebd67f3fe2
+2025-10-21 17:35:45 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 3e32f5ca-e743-46ce-9572-98ebd67f3fe2
+2025-10-21 17:36:08 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 5c5d0ad3-3a5b-41b5-9608-5e112622136a
+2025-10-21 17:36:14 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 5c5d0ad3-3a5b-41b5-9608-5e112622136a
+2025-10-21 17:36:14 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 8de4dca6-caac-4957-93ca-06b18fd1dbac
+2025-10-21 17:36:15 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 8de4dca6-caac-4957-93ca-06b18fd1dbac
+2025-10-21 17:36:15 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 9c6532b4-1c6b-4388-8cbb-f55220b6a1d8
+2025-10-21 17:36:17 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 9c6532b4-1c6b-4388-8cbb-f55220b6a1d8
+2025-10-21 17:36:17 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: c10b17c4-bd97-4bdf-921d-86fb6d9942b1
+2025-10-21 17:36:18 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: c10b17c4-bd97-4bdf-921d-86fb6d9942b1
+2025-10-21 17:36:18 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 65e03d79-7710-4e7b-9482-cce10fb73535
+2025-10-21 17:36:20 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 65e03d79-7710-4e7b-9482-cce10fb73535
+2025-10-22 15:14:14 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 15:14:33 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 5398f50a-ebbd-48e2-abac-6d4e8d12250e
+2025-10-22 15:14:38 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 5398f50a-ebbd-48e2-abac-6d4e8d12250e
+2025-10-22 15:21:36 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 15:21:54 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 4fb0b026-d084-4a2d-a0b0-877207634625
+2025-10-22 15:22:01 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 4fb0b026-d084-4a2d-a0b0-877207634625
+2025-10-22 15:22:01 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: d9833deb-f4a5-4cfe-9590-239c7230fea2
+2025-10-22 15:22:04 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: d9833deb-f4a5-4cfe-9590-239c7230fea2
+2025-10-22 15:22:04 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 0e53cc87-7afd-4ad3-ab62-b8bfb0b6e81a
+2025-10-22 15:22:05 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 0e53cc87-7afd-4ad3-ab62-b8bfb0b6e81a
+2025-10-22 15:22:05 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: d1260323-b964-4d34-8007-a1050a2de533
+2025-10-22 15:22:06 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: d1260323-b964-4d34-8007-a1050a2de533
+2025-10-22 15:22:06 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: aeae4f78-fc37-4076-9b1c-9b1268191623
+2025-10-22 15:22:07 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: aeae4f78-fc37-4076-9b1c-9b1268191623
+2025-10-22 15:22:26 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 1971169b-6756-44dc-a1a4-a4a8c40624de
+2025-10-22 15:22:31 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 1971169b-6756-44dc-a1a4-a4a8c40624de
+2025-10-22 15:22:31 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 87465500-6193-4fcb-aa6d-192f742620ef
+2025-10-22 15:22:32 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 87465500-6193-4fcb-aa6d-192f742620ef
+2025-10-22 15:22:32 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 5b5e7e1c-3e10-44ac-848e-393e6b573739
+2025-10-22 15:22:33 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 5b5e7e1c-3e10-44ac-848e-393e6b573739
+2025-10-22 15:22:33 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: b2cd3928-5413-4c86-8f1a-661d78cf6ec2
+2025-10-22 15:22:35 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: b2cd3928-5413-4c86-8f1a-661d78cf6ec2
+2025-10-22 15:22:35 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: dbfac098-aad7-4fa7-8080-44264efa9f77
+2025-10-22 15:22:36 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: dbfac098-aad7-4fa7-8080-44264efa9f77
+2025-10-22 15:25:33 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 15:25:50 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: c2af66cc-a5c8-4f73-a0bc-a6e2e788bee7
+2025-10-22 15:25:57 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: c2af66cc-a5c8-4f73-a0bc-a6e2e788bee7
+2025-10-22 15:26:21 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 15:26:38 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 15:26:56 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 15:27:19 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 2a9c06d8-d4f3-48f0-9e10-b66a67e3523e
+2025-10-22 15:27:22 [main] ERROR: Test Case [[TC_1]] FAILED ❌ - Error: Lỗi khi kiểm tra UI màn hình 1 - UUID: 2a9c06d8-d4f3-48f0-9e10-b66a67e3523e Error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [84001dc3-ffb5-45a0-8c8a-84c28dbca4cd, findElement {using=xpath, value=//android.widget.ImageView[@content-desc='Onboarding image']}]
+Capabilities {appium:app: D:\MaiNguyen\CONGTY\FPT\HOC..., appium:appActivity: com.fpl.streaming.presentat..., appium:appPackage: vn.fpt.fangtv.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: D:\MaiNguyen\CONGTY\FPT\HOC..., automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID, platformVersion: 16, uiautomator2ServerInstallTimeout: 60000}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 320, appium:deviceScreenSize: 720x1280, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2, appium:platformVersion: 16, appium:statBarHeight: 48, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000, appium:viewportRect: {height: 1232, left: 0, top: 48, width: 720}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 84001dc3-ffb5-45a0-8c8a-84c28dbca4cd
+2025-10-22 15:27:24 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 3acbf327-3f0a-49fd-b877-9f62d23e1333
+2025-10-22 15:27:33 [main] ERROR: Test Case [[TC_1]] FAILED ❌ - Error: Lỗi khi kiểm tra UI màn hình 1 - UUID: 3acbf327-3f0a-49fd-b877-9f62d23e1333 Error: Could not proxy command to the remote server. Original error: socket hang up
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1730c32-c157-4533-bf2f-5d7c63680ce7, findElement {using=xpath, value=//android.widget.ImageView[@content-desc='Onboarding image']}]
+Capabilities {appium:app: D:\MaiNguyen\CONGTY\FPT\HOC..., appium:appActivity: com.fpl.streaming.presentat..., appium:appPackage: vn.fpt.fangtv.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: D:\MaiNguyen\CONGTY\FPT\HOC..., automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID, platformVersion: 16, uiautomator2ServerInstallTimeout: 60000}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 320, appium:deviceScreenSize: 720x1280, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2, appium:platformVersion: 16, appium:statBarHeight: 48, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000, appium:viewportRect: {height: 1232, left: 0, top: 48, width: 720}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1730c32-c157-4533-bf2f-5d7c63680ce7
+2025-10-22 15:27:34 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 876f66b9-c23c-43ba-9aa7-6d8da02bbccd
+2025-10-22 15:27:34 [main] ERROR: Test Case [[TC_2]] FAILED ❌ - Error: Lỗi khi chuyển sang màn hình 2 - UUID: 876f66b9-c23c-43ba-9aa7-6d8da02bbccd Error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1730c32-c157-4533-bf2f-5d7c63680ce7, findElement {using=xpath, value=//android.widget.TextView[@text='Tiếp tục']}]
+Capabilities {appium:app: D:\MaiNguyen\CONGTY\FPT\HOC..., appium:appActivity: com.fpl.streaming.presentat..., appium:appPackage: vn.fpt.fangtv.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: D:\MaiNguyen\CONGTY\FPT\HOC..., automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID, platformVersion: 16, uiautomator2ServerInstallTimeout: 60000}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 320, appium:deviceScreenSize: 720x1280, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2, appium:platformVersion: 16, appium:statBarHeight: 48, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000, appium:viewportRect: {height: 1232, left: 0, top: 48, width: 720}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1730c32-c157-4533-bf2f-5d7c63680ce7
+2025-10-22 15:27:34 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 86eeb9cc-d91e-4f2a-be93-3807017164d1
+2025-10-22 15:27:35 [main] ERROR: Test Case [[TC_4]] FAILED ❌ - Error: Lỗi khi chuyển sang màn hình 3 - UUID: 86eeb9cc-d91e-4f2a-be93-3807017164d1 Error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1730c32-c157-4533-bf2f-5d7c63680ce7, findElement {using=xpath, value=//android.widget.TextView[@text='Tiếp tục']}]
+Capabilities {appium:app: D:\MaiNguyen\CONGTY\FPT\HOC..., appium:appActivity: com.fpl.streaming.presentat..., appium:appPackage: vn.fpt.fangtv.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: D:\MaiNguyen\CONGTY\FPT\HOC..., automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID, platformVersion: 16, uiautomator2ServerInstallTimeout: 60000}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 320, appium:deviceScreenSize: 720x1280, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2, appium:platformVersion: 16, appium:statBarHeight: 48, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000, appium:viewportRect: {height: 1232, left: 0, top: 48, width: 720}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1730c32-c157-4533-bf2f-5d7c63680ce7
+2025-10-22 15:28:55 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 15:29:15 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: b65d433a-d384-4ef9-99bd-801d70a817c1
+2025-10-22 15:29:21 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: b65d433a-d384-4ef9-99bd-801d70a817c1
+2025-10-22 15:29:21 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 4b75c79e-77c5-454e-8387-0b7c90404b54
+2025-10-22 15:29:23 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 4b75c79e-77c5-454e-8387-0b7c90404b54
+2025-10-22 15:29:23 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 76a3eeb1-0cc6-4996-9990-355d11cacd16
+2025-10-22 15:29:24 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 76a3eeb1-0cc6-4996-9990-355d11cacd16
+2025-10-22 15:29:24 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 7b93c3c3-9275-4439-b0fd-7f54c45ea4cd
+2025-10-22 15:29:25 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 7b93c3c3-9275-4439-b0fd-7f54c45ea4cd
+2025-10-22 15:29:25 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: a8506c74-c2ba-479e-8b41-58136a17acb2
+2025-10-22 15:29:26 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: a8506c74-c2ba-479e-8b41-58136a17acb2
+2025-10-22 15:29:47 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 15:30:06 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 486980d8-1127-459b-b665-20aac20dac16
+2025-10-22 15:30:13 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 486980d8-1127-459b-b665-20aac20dac16
+2025-10-22 15:30:13 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: b8600d7e-d3c4-4a0d-8d13-7d19df244e37
+2025-10-22 15:30:14 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: b8600d7e-d3c4-4a0d-8d13-7d19df244e37
+2025-10-22 15:30:14 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: c0c07847-cbc3-4b4a-b04c-d2eb06d8a929
+2025-10-22 15:30:15 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: c0c07847-cbc3-4b4a-b04c-d2eb06d8a929
+2025-10-22 15:30:15 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: d7d3efac-856b-4d10-af54-3a719895b952
+2025-10-22 15:30:17 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: d7d3efac-856b-4d10-af54-3a719895b952
+2025-10-22 15:30:17 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 75057e86-587c-4246-860b-3a1d7e0433b6
+2025-10-22 15:30:18 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 75057e86-587c-4246-860b-3a1d7e0433b6
+2025-10-22 16:49:11 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 16:49:54 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: ff1249fc-d104-4431-b07a-ed485eded364
+2025-10-22 16:50:03 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: ff1249fc-d104-4431-b07a-ed485eded364
+2025-10-22 16:50:52 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-22 16:51:26 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: e7156a7b-67b8-4941-8b78-0db47c2a2b8e
+2025-10-22 16:51:40 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: e7156a7b-67b8-4941-8b78-0db47c2a2b8e
+2025-10-22 16:51:40 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 702e32d2-e181-46d9-b4e2-9c53dd9d14f2
+2025-10-22 16:51:43 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 702e32d2-e181-46d9-b4e2-9c53dd9d14f2
+2025-10-22 16:51:43 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: ed9ececf-c61f-44a3-a1f5-bf17e770b91e
+2025-10-22 16:51:44 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: ed9ececf-c61f-44a3-a1f5-bf17e770b91e
+2025-10-22 16:51:45 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: e5971789-75a7-485c-a441-1cc78055d4a8
+2025-10-22 16:51:47 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: e5971789-75a7-485c-a441-1cc78055d4a8
+2025-10-22 16:51:47 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 01878d2b-913a-4738-945c-f91ab9e2854c
+2025-10-22 16:51:48 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 01878d2b-913a-4738-945c-f91ab9e2854c
+2025-10-22 16:52:35 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 16:53:06 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 7cee561e-6563-4db2-a777-7463a14f8e9a
+2025-10-22 16:53:14 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 7cee561e-6563-4db2-a777-7463a14f8e9a
+2025-10-22 16:53:15 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 7f99156a-53a4-492f-a2c6-c925fad7e8b6
+2025-10-22 16:53:17 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 7f99156a-53a4-492f-a2c6-c925fad7e8b6
+2025-10-22 16:53:17 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 1668f2e8-18b5-4097-be70-9faf6d20a431
+2025-10-22 16:53:19 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 1668f2e8-18b5-4097-be70-9faf6d20a431
+2025-10-22 16:53:19 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 88d8ba69-b206-4b4f-bd84-c21f1f9b4549
+2025-10-22 16:53:21 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 88d8ba69-b206-4b4f-bd84-c21f1f9b4549
+2025-10-22 16:53:21 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 6f098ae1-11ec-47aa-bbbf-8fa5271c91ef
+2025-10-22 16:53:22 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 6f098ae1-11ec-47aa-bbbf-8fa5271c91ef
+2025-10-22 16:53:50 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: fb2eee68-8fed-4883-a2b9-46615b697771
+2025-10-22 16:53:58 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: fb2eee68-8fed-4883-a2b9-46615b697771
+2025-10-22 16:53:58 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: f64f93d2-d72e-40f0-b30e-422a31c48e6a
+2025-10-22 16:54:00 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: f64f93d2-d72e-40f0-b30e-422a31c48e6a
+2025-10-22 16:54:00 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 47d340e3-33f0-4a65-bb85-5d1105d703d9
+2025-10-22 16:54:01 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 47d340e3-33f0-4a65-bb85-5d1105d703d9
+2025-10-22 16:54:01 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 20d411f9-7d0c-489d-8d03-ad6b47b95c2f
+2025-10-22 16:54:03 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 20d411f9-7d0c-489d-8d03-ad6b47b95c2f
+2025-10-22 16:54:04 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 86b33004-0e29-48ca-890c-e03e65f33877
+2025-10-22 16:54:05 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 86b33004-0e29-48ca-890c-e03e65f33877
+2025-10-22 16:55:51 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 16:56:30 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 7d8d4fd0-680e-4923-8c4e-caf639d77224
+2025-10-22 16:56:37 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 7d8d4fd0-680e-4923-8c4e-caf639d77224
+2025-10-22 16:56:37 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: d1b17e66-be2b-4591-ac9a-efd056d1ff7e
+2025-10-22 16:56:39 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: d1b17e66-be2b-4591-ac9a-efd056d1ff7e
+2025-10-22 16:56:39 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 3fc7a829-c37d-474a-8067-156bc53f5340
+2025-10-22 16:56:40 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 3fc7a829-c37d-474a-8067-156bc53f5340
+2025-10-22 16:56:40 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: f06b6b69-6ce2-4081-acb5-4dc0337f2c71
+2025-10-22 16:56:41 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: f06b6b69-6ce2-4081-acb5-4dc0337f2c71
+2025-10-22 16:56:41 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 22ed2dbc-4923-4a26-8380-8cdd897791d8
+2025-10-22 16:56:42 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 22ed2dbc-4923-4a26-8380-8cdd897791d8
+2025-10-22 16:57:04 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: fe682ad9-fdd8-4827-9cc5-bc3c7f43e883
+2025-10-22 16:57:12 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: fe682ad9-fdd8-4827-9cc5-bc3c7f43e883
+2025-10-22 16:57:12 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 74bdcd21-ab28-4bd7-8ccb-9bb7cd20bad4
+2025-10-22 16:57:14 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 74bdcd21-ab28-4bd7-8ccb-9bb7cd20bad4
+2025-10-22 16:57:14 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 36479562-61de-462a-aebf-a1547c882557
+2025-10-22 16:57:16 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 36479562-61de-462a-aebf-a1547c882557
+2025-10-22 16:57:16 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 594790e7-8151-468b-a3f7-01b839c2bf70
+2025-10-22 16:57:17 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 594790e7-8151-468b-a3f7-01b839c2bf70
+2025-10-22 16:57:17 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 3afd1a82-25b9-45c0-b987-3a68e0f68aff
+2025-10-22 16:57:18 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 3afd1a82-25b9-45c0-b987-3a68e0f68aff
+2025-10-22 16:58:21 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 16:58:39 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: e1cea581-c86f-43f0-bf68-c9f4f3f41d81
+2025-10-22 16:58:46 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: e1cea581-c86f-43f0-bf68-c9f4f3f41d81
+2025-10-22 16:58:46 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 94d2f130-be5d-4dce-8435-62685d6b14e0
+2025-10-22 16:58:48 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 94d2f130-be5d-4dce-8435-62685d6b14e0
+2025-10-22 16:58:48 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: cc7a9b9f-2f0e-460a-b85c-626781498fd3
+2025-10-22 16:58:49 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: cc7a9b9f-2f0e-460a-b85c-626781498fd3
+2025-10-22 16:58:49 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 535d641e-d6fa-4910-8125-a6455d8f8a11
+2025-10-22 16:58:50 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 535d641e-d6fa-4910-8125-a6455d8f8a11
+2025-10-22 16:58:50 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 4f681747-4fcf-4b20-9254-e1916d47dfd3
+2025-10-22 16:58:51 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 4f681747-4fcf-4b20-9254-e1916d47dfd3
+2025-10-22 16:59:11 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: a193fc67-0d2c-443e-b3db-13d7da0bc6a4
+2025-10-22 16:59:16 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: a193fc67-0d2c-443e-b3db-13d7da0bc6a4
+2025-10-22 16:59:16 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: d25056e1-0c72-42a1-b692-218d7ac949c9
+2025-10-22 16:59:17 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: d25056e1-0c72-42a1-b692-218d7ac949c9
+2025-10-22 16:59:17 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: fc6e7f1e-d491-4c54-ac3a-4d56dc7655ba
+2025-10-22 16:59:19 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: fc6e7f1e-d491-4c54-ac3a-4d56dc7655ba
+2025-10-22 16:59:19 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 8546a4a4-3747-4c57-af75-54f7704e2e39
+2025-10-22 16:59:20 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 8546a4a4-3747-4c57-af75-54f7704e2e39
+2025-10-22 16:59:20 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 2da3c333-645e-4637-823d-952dde104bed
+2025-10-22 16:59:21 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 2da3c333-645e-4637-823d-952dde104bed
+2025-10-22 17:01:59 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 17:03:13 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 17:03:39 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 2f2a8a25-08d4-420d-8d23-e29477702878
+2025-10-22 17:03:46 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 2f2a8a25-08d4-420d-8d23-e29477702878
+2025-10-22 17:03:47 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 0add8148-756f-4abc-9fd1-cce6faa19864
+2025-10-22 17:03:48 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 0add8148-756f-4abc-9fd1-cce6faa19864
+2025-10-22 17:03:48 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: cc3aec37-7f35-4391-bb36-978cd7a57260
+2025-10-22 17:03:49 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: cc3aec37-7f35-4391-bb36-978cd7a57260
+2025-10-22 17:03:49 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: a67ced1f-8c04-4086-a812-780589f63744
+2025-10-22 17:03:51 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: a67ced1f-8c04-4086-a812-780589f63744
+2025-10-22 17:03:51 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: cdd692d4-aeb4-47e8-a36e-b1e51a47ea29
+2025-10-22 17:03:51 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: cdd692d4-aeb4-47e8-a36e-b1e51a47ea29
+2025-10-22 17:04:15 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 17be595e-45dd-426f-9cda-9154d63d7e2b
+2025-10-22 17:04:21 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 17be595e-45dd-426f-9cda-9154d63d7e2b
+2025-10-22 17:04:21 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: e701fd65-8f40-403b-9ed1-f4ace7aedc7d
+2025-10-22 17:04:23 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: e701fd65-8f40-403b-9ed1-f4ace7aedc7d
+2025-10-22 17:04:23 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: dc7ba195-cc62-4ed4-8906-cb24521bfe06
+2025-10-22 17:04:24 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: dc7ba195-cc62-4ed4-8906-cb24521bfe06
+2025-10-22 17:04:24 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 758685ea-f3db-4d3f-b04f-28e72be86117
+2025-10-22 17:04:26 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 758685ea-f3db-4d3f-b04f-28e72be86117
+2025-10-22 17:04:26 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 2ca9d4f9-7fef-4c46-a674-de0781a7e383
+2025-10-22 17:04:27 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 2ca9d4f9-7fef-4c46-a674-de0781a7e383
+2025-10-22 17:25:28 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 17:25:59 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 9cd6c37b-17c5-4541-94b3-459e725be11c
+2025-10-22 17:26:09 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 9cd6c37b-17c5-4541-94b3-459e725be11c
+2025-10-22 17:26:09 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 20310ed3-d6a7-48ec-b7dd-cf8251960d16
+2025-10-22 17:26:11 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 20310ed3-d6a7-48ec-b7dd-cf8251960d16
+2025-10-22 17:26:11 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: e2a46dd6-a309-4bf0-b3d0-6dfaf331a986
+2025-10-22 17:26:11 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: e2a46dd6-a309-4bf0-b3d0-6dfaf331a986
+2025-10-22 17:26:11 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: b9269f64-778d-4cf9-a2bd-b04e7d31dc65
+2025-10-22 17:26:13 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: b9269f64-778d-4cf9-a2bd-b04e7d31dc65
+2025-10-22 17:26:13 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: de0a46c0-e1d2-4a18-ac9c-78e7cffa85c0
+2025-10-22 17:26:14 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: de0a46c0-e1d2-4a18-ac9c-78e7cffa85c0
+2025-10-22 17:26:43 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 43552aab-9aec-4511-9b72-7cf409b18e58
+2025-10-22 17:26:50 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 43552aab-9aec-4511-9b72-7cf409b18e58
+2025-10-22 17:26:50 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 2792c4e8-e3f2-46dd-9b41-bd2197118d25
+2025-10-22 17:26:51 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 2792c4e8-e3f2-46dd-9b41-bd2197118d25
+2025-10-22 17:26:51 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 24395b70-819c-45fc-badd-5f56431cef18
+2025-10-22 17:26:52 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 24395b70-819c-45fc-badd-5f56431cef18
+2025-10-22 17:26:52 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 5d2d9446-391f-4f53-81f4-f8e04496fc75
+2025-10-22 17:26:54 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 5d2d9446-391f-4f53-81f4-f8e04496fc75
+2025-10-22 17:26:54 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 5ea88eff-5126-44e9-8a66-4e77ce84f653
+2025-10-22 17:26:54 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 5ea88eff-5126-44e9-8a66-4e77ce84f653
+2025-10-22 17:31:24 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 17:31:48 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 435b52ca-9b38-4038-a1ca-d0deb51b2b61
+2025-10-22 17:31:54 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 435b52ca-9b38-4038-a1ca-d0deb51b2b61
+2025-10-22 17:31:54 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 9bc2d5ce-ce89-4db7-8f9e-780e5c1512eb
+2025-10-22 17:31:56 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 9bc2d5ce-ce89-4db7-8f9e-780e5c1512eb
+2025-10-22 17:31:56 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: ed4cb288-3bf8-4e5c-9f9c-cb174df2ce98
+2025-10-22 17:31:57 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: ed4cb288-3bf8-4e5c-9f9c-cb174df2ce98
+2025-10-22 17:31:57 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 9cd7554b-053b-4ed8-801d-9a016f055439
+2025-10-22 17:31:58 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 9cd7554b-053b-4ed8-801d-9a016f055439
+2025-10-22 17:31:58 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 602b4ceb-3f44-4123-9829-787c4572a0c1
+2025-10-22 17:31:59 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 602b4ceb-3f44-4123-9829-787c4572a0c1
+2025-10-22 17:32:20 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: f2aa42ef-ac74-4a63-b806-f764130abc8c
+2025-10-22 17:32:26 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: f2aa42ef-ac74-4a63-b806-f764130abc8c
+2025-10-22 17:32:26 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: a1288fae-94d6-4dca-89aa-0e74dfc738a8
+2025-10-22 17:32:28 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: a1288fae-94d6-4dca-89aa-0e74dfc738a8
+2025-10-22 17:32:28 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: defce09b-a8d7-4d45-8d3f-4b97458fa2b7
+2025-10-22 17:32:29 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: defce09b-a8d7-4d45-8d3f-4b97458fa2b7
+2025-10-22 17:32:29 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 1f2d218f-2877-4c1b-be26-6a9c4cb4ea70
+2025-10-22 17:32:31 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 1f2d218f-2877-4c1b-be26-6a9c4cb4ea70
+2025-10-22 17:32:31 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 6e18072d-c226-4e63-9881-37b7d2bc2a82
+2025-10-22 17:32:32 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 6e18072d-c226-4e63-9881-37b7d2bc2a82
+2025-10-22 17:37:58 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-22 17:38:21 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: a43628ee-2133-4988-9bf4-e74984313865
+2025-10-22 17:38:23 [main] ERROR: Test Case [[TC_1]] FAILED ❌ - Error: Lỗi khi kiểm tra UI màn hình 1 - UUID: a43628ee-2133-4988-9bf4-e74984313865 Error: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-10-22 17:38:23 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 42c07b7f-6af3-461d-bc66-29e27ad21cb0
+2025-10-22 17:38:24 [main] ERROR: Test Case [[TC_2]] FAILED ❌ - Error: Lỗi khi chuyển sang màn hình 2 - UUID: 42c07b7f-6af3-461d-bc66-29e27ad21cb0 Error: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-10-22 17:38:24 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 53860d6e-ad84-4aab-a3d5-f08900dfe352
+2025-10-22 17:38:24 [main] ERROR: Test Case [[TC_4]] FAILED ❌ - Error: Lỗi khi chuyển sang màn hình 3 - UUID: 53860d6e-ad84-4aab-a3d5-f08900dfe352 Error: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-10-22 17:38:24 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 972063b9-721d-4a76-b38e-d3e37cd3a2c1
+2025-10-22 17:38:28 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 972063b9-721d-4a76-b38e-d3e37cd3a2c1
+2025-10-22 17:38:29 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: ad085df3-30e8-49aa-abf4-b1871ae0fbcd
+2025-10-22 17:38:30 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: ad085df3-30e8-49aa-abf4-b1871ae0fbcd
+2025-10-22 17:38:30 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 74e829ce-b6d2-46c4-9297-34272581b59e
+2025-10-22 17:38:31 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 74e829ce-b6d2-46c4-9297-34272581b59e
+2025-10-22 17:38:31 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 2ef0964b-c771-4657-9fdc-b5d5375409f4
+2025-10-22 17:38:32 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 2ef0964b-c771-4657-9fdc-b5d5375409f4
+2025-10-22 17:38:32 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 3d610cb9-f3ca-4562-8fe6-c0407ecccfa9
+2025-10-22 17:38:33 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 3d610cb9-f3ca-4562-8fe6-c0407ecccfa9
+2025-10-23 11:25:52 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-23 11:26:23 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 53889962-22c3-47d7-9a35-dfff31af873e
+2025-10-23 11:26:29 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 53889962-22c3-47d7-9a35-dfff31af873e
+2025-10-23 11:26:29 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: ab4eb9e5-68cf-4bd3-9791-92a04aee13ed
+2025-10-23 11:26:31 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: ab4eb9e5-68cf-4bd3-9791-92a04aee13ed
+2025-10-23 11:26:31 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 6a4cab08-4467-4e9a-90a3-8fbb2eb714d9
+2025-10-23 11:26:32 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 6a4cab08-4467-4e9a-90a3-8fbb2eb714d9
+2025-10-23 11:26:32 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 45cbbaa9-7eb1-46d5-bc6a-7f756236dd26
+2025-10-23 11:26:33 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 45cbbaa9-7eb1-46d5-bc6a-7f756236dd26
+2025-10-23 11:26:33 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 1474d5e3-ba17-47bb-a823-dd60103eeb49
+2025-10-23 11:26:34 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 1474d5e3-ba17-47bb-a823-dd60103eeb49
+2025-10-23 11:26:55 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 2e8df7de-5a11-4771-9b13-b3bd5fbbe754
+2025-10-23 11:26:59 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 2e8df7de-5a11-4771-9b13-b3bd5fbbe754
+2025-10-23 11:26:59 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 784773f8-1989-469b-96d9-a63d62ef00f3
+2025-10-23 11:27:01 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 784773f8-1989-469b-96d9-a63d62ef00f3
+2025-10-23 11:27:01 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: a6b505b5-013a-4e6a-8188-163e7a935c7d
+2025-10-23 11:27:01 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: a6b505b5-013a-4e6a-8188-163e7a935c7d
+2025-10-23 11:27:02 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 3823304d-f112-4d48-9229-6c3542233372
+2025-10-23 11:27:03 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 3823304d-f112-4d48-9229-6c3542233372
+2025-10-23 11:27:03 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 9b60ec7e-92f5-46c3-8d4a-8a7e01bd4b77
+2025-10-23 11:27:03 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 9b60ec7e-92f5-46c3-8d4a-8a7e01bd4b77
+2025-10-23 15:16:04 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-23 15:16:47 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: ca3fdbb3-7b22-45c1-92e7-ddc106668b25
+2025-10-23 15:17:00 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: ca3fdbb3-7b22-45c1-92e7-ddc106668b25
+2025-10-23 15:17:47 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-23 15:18:06 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-23 15:18:49 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 6535e7db-ce9d-4730-8389-83d6b366666a
+2025-10-23 15:18:59 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 6535e7db-ce9d-4730-8389-83d6b366666a
+2025-10-23 15:18:59 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: 3a527c96-aba2-4520-aacb-5639005f50c1
+2025-10-23 15:19:02 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: 3a527c96-aba2-4520-aacb-5639005f50c1
+2025-10-23 15:19:02 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: ead69fa3-1aca-4342-815a-20971b493551
+2025-10-23 15:19:04 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: ead69fa3-1aca-4342-815a-20971b493551
+2025-10-23 15:19:04 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: a80b93ab-46c8-4781-8ca3-ea55506abcc0
+2025-10-23 15:19:06 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: a80b93ab-46c8-4781-8ca3-ea55506abcc0
+2025-10-23 15:19:06 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: d78b8948-2bc3-4d42-9a4b-3f58f391e7b7
+2025-10-23 15:19:07 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: d78b8948-2bc3-4d42-9a4b-3f58f391e7b7
+2025-10-23 15:19:55 [main] INFO : [TestNG] Running:
+  C:\Users\Mai Nguyen\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2025-10-23 15:20:24 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: de6153d9-6471-4d36-afb6-6a2af714627f
+2025-10-23 15:20:34 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: de6153d9-6471-4d36-afb6-6a2af714627f
+2025-10-23 15:20:34 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: d33f1894-76f2-453a-a3c7-e14cb2e20d94
+2025-10-23 15:20:37 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: d33f1894-76f2-453a-a3c7-e14cb2e20d94
+2025-10-23 15:20:37 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 6a401fb1-cb4e-43e6-b75d-debe26804b88
+2025-10-23 15:20:39 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 6a401fb1-cb4e-43e6-b75d-debe26804b88
+2025-10-23 15:20:39 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 75bbcffb-4ea4-4332-9a5d-b64ca159b9fd
+2025-10-23 15:20:42 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 75bbcffb-4ea4-4332-9a5d-b64ca159b9fd
+2025-10-23 15:20:42 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: 6fde2112-61d6-4286-b694-ede6e940bd98
+2025-10-23 15:20:43 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: 6fde2112-61d6-4286-b694-ede6e940bd98
+2025-10-23 15:22:50 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-10-23 15:23:26 [main] INFO : Test Case [[TC_1]] Start - Bắt đầu kiểm tra UI của màn hình 1 - UUID: 48365dae-a8ad-4196-ba64-cb5987baed81
+2025-10-23 15:23:36 [main] INFO : Test Case [[TC_1]] PASSED ✅ - Giao diện màn hình 1 hiển thị đầy đủ - UUID: 48365dae-a8ad-4196-ba64-cb5987baed81
+2025-10-23 15:23:36 [main] INFO : Test Case [[TC_2]] Start - Bắt đầu kiểm tra chuyển từ màn hình 1 sang màn hình 2 - UUID: d8eb4be3-a340-41bd-9db9-9b43836934b6
+2025-10-23 15:23:38 [main] INFO : Test Case [[TC_2]] PASSED ✅ - Chuyển sang màn hình 2 thành công - UUID: d8eb4be3-a340-41bd-9db9-9b43836934b6
+2025-10-23 15:23:38 [main] INFO : Test Case [[TC_3]] Start - Bắt đầu kiểm tra UI của màn hình 2 - UUID: 2f801dad-c16b-48c3-882b-dfb6c18e77d9
+2025-10-23 15:23:40 [main] INFO : Test Case [[TC_3]] PASSED ✅ - Giao diện màn hình 2 hiển thị đầy đủ - UUID: 2f801dad-c16b-48c3-882b-dfb6c18e77d9
+2025-10-23 15:23:40 [main] INFO : Test Case [[TC_4]] Start - Bắt đầu kiểm tra chuyển từ màn hình 2 sang màn hình 3 - UUID: 8cd6f575-4ec4-485f-813d-fb63bf2dbefe
+2025-10-23 15:23:42 [main] INFO : Test Case [[TC_4]] PASSED ✅ - Chuyển sang màn hình 3 thành công - UUID: 8cd6f575-4ec4-485f-813d-fb63bf2dbefe
+2025-10-23 15:23:42 [main] INFO : Test Case [[TC_5]] Start - Bắt đầu kiểm tra UI của màn hình 3 - UUID: fa2d1300-b8fb-47da-91c0-788d556a8ad1
+2025-10-23 15:23:43 [main] INFO : Test Case [[TC_5]] PASSED ✅ - Giao diện màn hình 3 hiển thị đầy đủ - UUID: fa2d1300-b8fb-47da-91c0-788d556a8ad1
+2025-10-29 13:53:58 [main] WARN : It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [D:\MaiNguyen\CONGTY\FPT\HOCTAP\GIT\AutoAppium\FangTVDemo\testng.xml] otherwise TestNG may fail or not work as expected.

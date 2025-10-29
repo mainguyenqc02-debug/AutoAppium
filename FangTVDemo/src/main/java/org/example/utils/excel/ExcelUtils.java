@@ -1,16 +1,16 @@
-package excel;
+package org.example.utils.excel;
 
-import common.TextConstants;
 import org.apache.poi.ss.usermodel.*;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+import org.example.utils.constants.ExcelConstants;
 
 import java.io.*;
 import java.util.Iterator;
 
-public class ExcelUtils1 {
+public class ExcelUtils {
 
     // Đường dẫn đến file Excel
-    private static final String EXCEL_FILE_PATH = TextConstants.EXCEL_FILE_PATH;  // Đường dẫn đến file Excel
+    private static final String EXCEL_FILE_PATH = ExcelConstants.EXCEL_FILE_PATH;  // Đường dẫn đến file Excel
 
     /**
      * Cập nhật kết quả vào file Excel trong sheet cụ thể.
@@ -55,7 +55,7 @@ public class ExcelUtils1 {
                     if (tcIdCell.getStringCellValue().equals(tcId)) {
                         // Cập nhật cột "Automated" thành "TRUE" hoặc "FAIL"
                         Cell resultCell = row.createCell(13, CellType.STRING);
-                        resultCell.setCellValue(result ? "TRUE" : "FAIL");
+                        resultCell.setCellValue(result ? "OK" : "NG");
                         isTestCaseFound = true;
                         break;
                     }
@@ -67,7 +67,7 @@ public class ExcelUtils1 {
                 int lastRowNum = sheet.getLastRowNum();
                 Row newRow = sheet.createRow(lastRowNum + 1);
                 newRow.createCell(0).setCellValue(tcId);
-                newRow.createCell(13).setCellValue(result ? "TRUE" : "FAIL");
+                newRow.createCell(13).setCellValue(result ? "OK" : "NG");
                 System.out.println("Không tìm thấy TC_ID: " + tcId + ", thêm dòng mới với kết quả " + (result ? "TRUE" : "FAIL"));
             }
 

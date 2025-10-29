@@ -1,4 +1,4 @@
-package common.log;
+package org.example.utils.log;
 
 import com.opencsv.CSVWriter;
 import java.io.File;
@@ -7,7 +7,7 @@ import java.io.IOException;
 import java.util.List;
 
 public class CsvLogger {
-    private static final String CSV_FILE_PATH = "test_results.csv";
+    private static final String CSV_FILE_PATH = "reportLogCSV/test_results.csv";
 
     // This will create the CSV file and add headers if it doesn't exist
     private static void initializeCsvFile() {

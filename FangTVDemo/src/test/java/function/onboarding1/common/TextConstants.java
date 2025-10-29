@@ -1,4 +1,4 @@
-package function.onboarding.common;
+package function.onboarding1.common;
 
 
 public class TextConstants {

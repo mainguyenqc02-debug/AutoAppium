@@ -5,7 +5,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-import static function.onboarding.common.TextConstants.*;
+import static function.onboarding.utils.TextConstants.*;
 
 public class Screen3Page {
     private AppiumDriver driver;

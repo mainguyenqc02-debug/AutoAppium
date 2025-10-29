@@ -4,9 +4,8 @@ import io.appium.java_client.AppiumDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
-import org.slf4j.Logger;
 
-import static function.onboarding.common.TextConstants.*;
+import static function.onboarding.utils.TextConstants.*;
 
 public class Screen2Page {
     private AppiumDriver driver;

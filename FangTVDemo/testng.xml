@@ -2,11 +2,19 @@
 <suite name="AppiumTestSuite" >
 
 
-    <test name="AppiumTest">
+<!--    <test name="AppiumTest">-->
+<!--        <classes>-->
+<!--            <class name="function.onboarding.testcase.AppiumTest"/>-->
+<!--            <class name="function.onboarding2.testcase.AppiumTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <!-- Test cho function.onboarding.testcase.AppiumTest -->
+    <test name="OnboardingTest">
         <classes>
-<!--            <class name="function.onboarding.testcase.AppiumTest1"/>-->
-            <class name="function.onboarding.testcase.AppiumTest1"/>
+            <class name="function.onboarding.testcase.AppiumTest"/>
         </classes>
     </test>
+
+
 
 </suite>
